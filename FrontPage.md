@@ -1,9 +1,3 @@
-Documentation pages are from https://code.google.com/p/wrtbwmon/w/list
-
-
-***
-
-
 # What is it ? #
 
 A small shell script designed to run on linux powered routers (OpenWRT, DD-WRT, but also other routers where shell access is available). It provides per user bandwidth monitoring capabilities and generates usage reports.
