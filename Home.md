@@ -9,3 +9,5 @@ These documentation pages are migrated from https://code.google.com/p/wrtbwmon/w
 [[KnownIssues|KnownIssues]]
 
 [[Notes|Notes]]
+
+[[Screenshot|Screenshot]]
