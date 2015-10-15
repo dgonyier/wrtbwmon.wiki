@@ -9,7 +9,7 @@ Documentation pages are from https://code.google.com/p/wrtbwmon/w/list
 A small shell script designed to run on linux powered routers (OpenWRT, DD-WRT, but also other routers where shell access is available). It provides per user bandwidth monitoring capabilities and generates usage reports.
 
 # How do I use it ? #
-Please have a look at this wiki page : http://code.google.com/p/wrtbwmon/wiki/Deploying
+Please have a look at this wiki page : [https://github.com/dgonyier/wrtbwmon/wiki/Deploying](https://github.com/dgonyier/wrtbwmon/wiki/Deploying)
 
 # Alternatives #
 wrtbwmon is not actively developed anymore. I invite you to consider these alternative projects :
