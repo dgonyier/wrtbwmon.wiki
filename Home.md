@@ -6,4 +6,4 @@ These documentation pages are migrated from https://code.google.com/p/wrtbwmon/w
 
 [[Deploying|Deploying]]
 
-[[KnownIssues|KnowIssues]]
+[[KnownIssues|KnownIssues]]
