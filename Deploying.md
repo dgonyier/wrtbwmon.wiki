@@ -91,4 +91,5 @@ Adapt to you own needs.
 
 That's it !
 
-If you found this script useful, donations are welcome at 1wrt3qXmu8xoXpJe99LapNFUCjwr7oVvh
+Note: Following is from the original author on Google code:
+> If you found this script useful, donations are welcome at 1wrt3qXmu8xoXpJe99LapNFUCjwr7oVvh
